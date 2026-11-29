@@ -1,4 +1,4 @@
-# SATO Works — Portfolio / Game UI (v3.2)
+# SATO Works — Portfolio / Game UI (v3.3)
 
 業務改善Webアプリ、AI・開発支援、Chrome拡張、個人プロダクトの制作実績を紹介する静的ポートフォリオです。ゲーム風のHUD、レーダー、起動画面の演出を維持しながら、**作品の目的・実装状況・公開先**が伝わる文言へ更新しています。
 
@@ -16,7 +16,7 @@
 | AI・開発支援 | Personal AI Bridge | 開発中 |
 | AI・開発支援 | Universal AI Monitor | 開発中（合成データによるローカルデモ） |
 | AI・開発支援 | SATO Dev Hub | 開発中 |
-| 個人プロダクト | ANDW | 開発中 |
+| 個人プロダクト | ANDW | v0.1.0 ソース公開（Windows 11 x64、ビルド済み配布なし） |
 | 個人プロダクト | I'm done! | 仕様策定中 |
 
 カテゴリと開発状況は**独立したフィルター**です。「開発・検証中」は開発中と実機検証中の両方を表示します。各カードの `DETAIL` で、解決する課題と現在の進捗を確認できます。
@@ -91,3 +91,12 @@ python -m http.server 8000
 - 開発スタイル・速度・自己評価に関する主観的な表現を削除
 - プロフィールは制作領域・公開状況、対応工程は要件定義・設計・実装・検証などの事実に整理
 - 10作品・カテゴリ・実スクリーンショット・ゲームUI演出には変更なし
+
+## ANDW の公開情報（2026-11-30）
+
+- GitHub: https://github.com/satoruterashima/andw-desktop
+- ANDW v0.1.0 のソースコードを MIT License で公開。GitHub Releases のビルド済みZIPやインストーラーは未提供
+- 対応環境は Windows 11 x64。利用時はソースからビルド（READMEに従い `npm ci` → `npm start`）
+- 主な機能：Markdown（GFM）ビューア、Mermaid図、Dark/Light/Blueprint/Paperテーマ、PDF/HTML出力、ANDW.md整理、変更検知、Git履歴・差分とローカルスナップショット復元
+- ポートフォリオでは「ソース公開」と表示し、GitHubリンクを追加。公開中フィルターに含めた。公開作品数を3から4へ更新
+- 既存のスクリーンショット2枚と10作品の掲載構成は維持
